@@ -1,0 +1,15 @@
+{
+  "name": "Harmenite Global Tech Ltd",
+  "description": "Professional ICT solutions, training, and tech services in Nigeria. Cyber cafe, computer repairs, digital printing, and more.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "ICT Solutions",
+    "Tech Training",
+    "Digital Printing",
+    "Cyber Cafe"
+  ]
+}
