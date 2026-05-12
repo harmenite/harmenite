@@ -36,7 +36,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="text-xs font-bold text-brand-blue/40 uppercase tracking-widest mb-1">Call Us</p>
-                      <p className="text-brand-blue font-bold text-lg">+234 812 345 6789</p>
+                      <p className="text-brand-blue font-bold text-lg">+234 8113449932</p>
                     </div>
                   </div>
 
@@ -78,7 +78,7 @@ export default function Contact() {
                   Get instant replies to your enquiries. Our team is online and ready to assist you.
                 </p>
                 <a 
-                  href="https://wa.me/234811339932"              
+                  href="https://wa.me/2348113449932"              
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="bg-[#25D366] text-white flex items-center justify-center gap-2 py-4 rounded-xl font-bold shadow-lg shadow-[#25D366]/20 hover:scale-[1.02] transition-transform"
